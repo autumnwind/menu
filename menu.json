@@ -1,5 +1,11 @@
 {"Date": "20261130","KitchenNames": [
-{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"燕麥飯",
+{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"糙米飯",
+"MainCourse":"鐵板豆腐",
+"SecondaryCourse1":"滑蛋通心粉",
+"Vegetable":"有機青松菜",
+"Soup":"美式濃湯"
+}}
+,{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"燕麥飯",
 "MainCourse":"洋芋炒蛋(蔬)",
 "SecondaryCourse1":"毛豆細腐",
 "Vegetable":"豆酥高麗菜",
@@ -10,11 +16,5 @@
 "SecondaryCourse1":"蕃茄什錦鍋1",
 "Vegetable":"油菜7",
 "Soup":"元氣味噌湯2"
-}}
-,{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"糙米飯",
-"MainCourse":"鐵板豆腐",
-"SecondaryCourse1":"滑蛋通心粉",
-"Vegetable":"有機青松菜",
-"Soup":"美式濃湯"
 }}
 ]}
