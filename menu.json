@@ -1,20 +1,14 @@
-{"Date": "20261203","KitchenNames": [
-{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"小米飯",
-"MainCourse":"紅燒豬腳",
-"SecondaryCourse1":"柴香花枝丸",
-"Vegetable":"鵝白菜",
-"Soup":"酸辣湯"
+{"Date": "20261204","KitchenNames": [
+{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"白飯",
+"MainCourse":"韓式炸雞佐年糕",
+"SecondaryCourse1":"古早味滷蛋",
+"Vegetable":"菠菜",
+"Soup":"海芽金菇湯"
 }}
-,{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"藜麥飯",
-"MainCourse":"香滷豬排",
-"SecondaryCourse1":"紅絲炒蛋",
-"Vegetable":"香菇福山萵苣",
-"Soup":"冬瓜燉雞湯"
-}}
-,{"KitchenName":"全富食品有限公司","MemuList":{"StapleFood":"古早味炒飯2",
-"MainCourse":"菲力雞排",
-"SecondaryCourse1":"開陽白菜滷",
-"Vegetable":"青江菜6",
-"Soup":"香菇雞湯1"
+,{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"胚芽飯",
+"MainCourse":"安東燉雞",
+"SecondaryCourse1":"白菜福州丸",
+"Vegetable":"脆炒青松菜",
+"Soup":"蘿蔔排骨湯"
 }}
 ]}
