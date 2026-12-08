@@ -1,12 +1,5 @@
 {"Date": "20261208","KitchenNames": [
-{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"五穀飯",
-"MainCourse":"和風蒲燒魚",
-"SecondaryCourse1":"東洋咖哩雞",
-"Vegetable":"有機黑葉白菜",
-"Soup":"好彩頭湯",
-"附餐":"橘子"
-}}
-,{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"多穀飯",
+{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"多穀飯",
 "MainCourse":"蒜泥白肉",
 "SecondaryCourse1":"螞蟻上樹",
 "Vegetable":"香菇青江菜",
@@ -19,5 +12,12 @@
 "Vegetable":"鵝白菜3",
 "Soup":"蘿蔔雞湯1",
 "附餐":"椪柑"
+}}
+,{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"五穀飯",
+"MainCourse":"和風蒲燒魚",
+"SecondaryCourse1":"東洋咖哩雞",
+"Vegetable":"有機黑葉白菜",
+"Soup":"好彩頭湯",
+"附餐":"橘子"
 }}
 ]}
