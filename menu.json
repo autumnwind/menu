@@ -1,11 +1,5 @@
 {"Date": "20261209","KitchenNames": [
-{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"肉羹飯",
-"MainCourse":"香酥豬柳",
-"SecondaryCourse1":"泰式酸辣鍋貼",
-"Vegetable":"雙花菜",
-"Soup":"雪花雙菇湯"
-}}
-,{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"白飯",
+{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"白飯",
 "MainCourse":"泰式打拋豬柳",
 "SecondaryCourse1":"時瓜扒鮮菇",
 "Vegetable":"快炒福山萵苣",
@@ -17,5 +11,11 @@
 "SecondaryCourse1":"將軍滷味4",
 "Vegetable":"菠菜4",
 "Soup":"黃瓜丸片湯1"
+}}
+,{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"肉羹飯",
+"MainCourse":"香酥豬柳",
+"SecondaryCourse1":"泰式酸辣鍋貼",
+"Vegetable":"雙花菜",
+"Soup":"雪花雙菇湯"
 }}
 ]}
