@@ -1,12 +1,5 @@
 {"Date": "20261214","KitchenNames": [
-{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"胚芽飯",
-"MainCourse":"番茄滑蛋",
-"SecondaryCourse1":"滷味拼盤",
-"Vegetable":"有機荷葉白菜",
-"Soup":"竹筍湯",
-"附餐":"豆漿"
-}}
-,{"KitchenName":"全富食品有限公司","MemuList":{"StapleFood":"香鬆拌飯",
+{"KitchenName":"全富食品有限公司","MemuList":{"StapleFood":"香鬆拌飯",
 "MainCourse":"元氣蒸蛋1",
 "SecondaryCourse1":"港味拼盤1",
 "Vegetable":"菠菜5",
@@ -17,5 +10,12 @@
 "SecondaryCourse1":"客家小炒(蔬)",
 "Vegetable":"玉米拌油菜",
 "Soup":"蘿蔔腐皮湯(蔬)"
+}}
+,{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"胚芽飯",
+"MainCourse":"番茄滑蛋",
+"SecondaryCourse1":"滷味拼盤",
+"Vegetable":"有機荷葉白菜",
+"Soup":"竹筍湯",
+"附餐":"豆漿"
 }}
 ]}
