@@ -1,11 +1,5 @@
 {"Date": "20261214","KitchenNames": [
-{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"胚芽飯",
-"MainCourse":"滷蛋拼蘿蔔糕",
-"SecondaryCourse1":"客家小炒(蔬)",
-"Vegetable":"玉米拌油菜",
-"Soup":"蘿蔔腐皮湯(蔬)"
-}}
-,{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"胚芽飯",
+{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"胚芽飯",
 "MainCourse":"番茄滑蛋",
 "SecondaryCourse1":"滷味拼盤",
 "Vegetable":"有機荷葉白菜",
@@ -17,5 +11,11 @@
 "SecondaryCourse1":"港味拼盤1",
 "Vegetable":"菠菜5",
 "Soup":"香菇白菜羹湯"
+}}
+,{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"胚芽飯",
+"MainCourse":"滷蛋拼蘿蔔糕",
+"SecondaryCourse1":"客家小炒(蔬)",
+"Vegetable":"玉米拌油菜",
+"Soup":"蘿蔔腐皮湯(蔬)"
 }}
 ]}
