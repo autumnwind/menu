@@ -1,10 +1,17 @@
 {"Date": "20261215","KitchenNames": [
-{"KitchenName":"全富食品有限公司","MemuList":{"StapleFood":"高纖飯",
-"MainCourse":"椰香咖哩雞",
-"SecondaryCourse1":"肉燥滷蛋",
-"Vegetable":"油菜",
-"Soup":"四神風味湯",
-"附餐":"小蕃茄"
+{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"紫米飯",
+"MainCourse":"明洞燒肉片",
+"SecondaryCourse1":"部隊鍋",
+"Vegetable":"快炒蚵白菜",
+"Soup":"韓式大醬湯6",
+"附餐":"小番茄"
+}}
+,{"KitchenName":"全富食品有限公司","MemuList":{"StapleFood":"高纖飯",
+"MainCourse":"椰香咖哩雞2",
+"SecondaryCourse1":"肉燥滷蛋3",
+"Vegetable":"油菜8",
+"Soup":"四神風味湯2",
+"附餐":"小番茄"
 }}
 ,{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"五穀飯",
 "MainCourse":"蒜泥白肉",
@@ -12,12 +19,5 @@
 "Vegetable":"青松菜",
 "Soup":"關東煮湯",
 "附餐":"蕃茄"
-}}
-,{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"紫米飯",
-"MainCourse":"明洞燒肉片",
-"SecondaryCourse1":"部隊鍋",
-"Vegetable":"快炒蚵白菜",
-"Soup":"韓式大醬湯6",
-"附餐":"小番茄"
 }}
 ]}
