@@ -1,11 +1,5 @@
 {"Date": "20261217","KitchenNames": [
-{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"燕麥飯",
-"MainCourse":"蘑菇豬柳",
-"SecondaryCourse1":"筍片拌雞丁",
-"Vegetable":"鮮炒青江菜",
-"Soup":"雪花菇菇湯"
-}}
-,{"KitchenName":"全富食品有限公司","MemuList":{"StapleFood":"肉絲炒飯1",
+{"KitchenName":"全富食品有限公司","MemuList":{"StapleFood":"肉絲炒飯1",
 "MainCourse":"蜜汁雞腿",
 "SecondaryCourse1":"佛跳牆5",
 "Vegetable":"福山萵苣6",
@@ -16,5 +10,11 @@
 "SecondaryCourse1":"麻婆豆腐",
 "Vegetable":"青江菜",
 "Soup":"冬菜雞湯"
+}}
+,{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"燕麥飯",
+"MainCourse":"蘑菇豬柳",
+"SecondaryCourse1":"筍片拌雞丁",
+"Vegetable":"鮮炒青江菜",
+"Soup":"雪花菇菇湯"
 }}
 ]}
