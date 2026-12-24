@@ -1,11 +1,5 @@
 {"Date": "20261224","KitchenNames": [
-{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"小米飯",
-"MainCourse":"貴妃雞腿",
-"SecondaryCourse1":"茄汁丸子通心粉",
-"Vegetable":"青江菜",
-"Soup":"美式濃湯"
-}}
-,{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"聖蛋炒飯",
+{"KitchenName":"昱品美食股份有限公司","MemuList":{"StapleFood":"聖蛋炒飯",
 "MainCourse":"台式大雞腿",
 "SecondaryCourse1":"花團錦簇",
 "Vegetable":"有機翠白菜",
@@ -17,5 +11,11 @@
 "SecondaryCourse1":"海苔洋芋拼盤",
 "Vegetable":"有機菠菜",
 "Soup":"黃金玉米濃湯"
+}}
+,{"KitchenName":"金星餐盒食品有限公司","MemuList":{"StapleFood":"小米飯",
+"MainCourse":"貴妃雞腿",
+"SecondaryCourse1":"茄汁丸子通心粉",
+"Vegetable":"青江菜",
+"Soup":"美式濃湯"
 }}
 ]}
